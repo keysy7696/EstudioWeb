@@ -1,0 +1,335 @@
+
+
+
+.cabecera-contacto {
+  background-color: #0d1e3c; 
+  padding: 60px 40px;
+  text-align: center;
+  border-bottom: 3px solid #1a4a8a;
+}
+
+.contenedor-cabecera {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.etiqueta-contacto {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #00aadd; 
+  margin-bottom: 12px;
+}
+
+.cabecera-contacto h1 {
+  color: white;
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+
+.cabecera-contacto p {
+  color: #6b82a8;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+
+  
+.seccion-presentacion-contacto {
+  background-color: white;
+  padding: 80px 40px;
+}
+
+.contenedor-presentacion {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.bloque-contacto-imagen {
+  flex: 1;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(13, 30, 60, 0.08);
+}
+
+.bloque-contacto-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bloque-contacto-texto {
+  flex: 1;
+}
+
+.bloque-contacto-texto h2 {
+  font-size: 2rem;
+  color: #0d1e3c;
+  margin-bottom: 15px;
+}
+
+.descripcion-introductoria {
+  font-size: 1.05rem;
+  color: #3d5278;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Tarjetas  */
+.tarjetas-info-rapida {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarjeta-min {
+  background-color: #f5f7fa;
+  border-left: 4px solid #1a4a8a;
+  padding: 15px 20px;
+  border-radius: 0 8px 8px 0;
+}
+
+.tarjeta-min h4 {
+  color: #0d1e3c;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.tarjeta-min p {
+  color: #3d5278;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* formulario y aside */
+.seccion-formulario-horario {
+  background-color: #f5f7fa;
+  padding: 80px 40px;
+  border-top: 1px solid #dde5f0;
+}
+
+.contenedor-formulario-horario {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+}
+
+.bloque-formulario-izq {
+  flex: 1.4; 
+}
+
+.caja-formulario {
+  background-color: white;
+  border: 1px solid #dde5f0;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(13, 30, 60, 0.02);
+}
+
+.caja-formulario h3 {
+  font-size: 1.6rem;
+  color: #0d1e3c;
+  margin-bottom: 5px;
+}
+
+.sub-form {
+  color: #6b82a8;
+  font-size: 0.95rem;
+  margin-bottom: 30px;
+}
+
+/*  inputs */
+.campo-grupo {
+  margin-bottom: 20px;
+}
+
+.campo-doble {
+  display: flex;
+  gap: 20px;
+}
+
+.campo-doble .campo-grupo {
+  flex: 1;
+}
+
+.campo-grupo label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #0d1e3c;
+  margin-bottom: 8px;
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #dde5f0;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  color: #1a2744;
+  outline: none;
+  background-color: #fff;
+  transition: border-color 0.2s;
+}
+
+.campo-grupo input:focus,
+.campo-grupo select:focus,
+.campo-grupo textarea:focus {
+  border-color: #1a4a8a;
+}
+
+/* envio */
+.boton-enviar-form {
+  width: 100%;
+  background-color: #0d1e3c;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.boton-enviar-form:hover {
+  background-color: #1a4a8a;
+}
+
+/* error*/
+.alerta-mensaje {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+.alerta-mensaje.error {
+  background-color: #fbeae9;
+  color: #c0392b;
+  border-left: 4px solid #c0392b;
+}
+.alerta-mensaje.exito {
+  background-color: #e8f8f5;
+  color: #27ae60;
+  border-left: 4px solid #27ae60;
+}
+
+
+.aside-horario-local {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.caja-aside-info {
+  background-color: white;
+  border: 1px solid #dde5f0;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(13, 30, 60, 0.02);
+}
+
+.caja-aside-info h3 {
+  font-size: 1.3rem;
+  color: #0d1e3c;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f5f7fa;
+  padding-bottom: 10px;
+}
+
+/* Lista de horarios */
+.caja-aside-info ul {
+  list-style: none;
+}
+
+.caja-aside-info ul li {
+  font-size: 0.95rem;
+  color: #3d5278;
+  padding: 8px 0;
+  border-bottom: 1px dashed #f5f7fa;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nota-atencion, .direccion-detalle {
+  font-size: 0.88rem;
+  color: #6b82a8;
+  line-height: 1.5;
+  margin-top: 15px;
+}
+
+/* ocal */
+.info-direccion-grafica {
+  background-color: #f5f7fa;
+  padding: 15px;
+  border-radius: 6px;
+  margin: 15px 0;
+}
+
+.info-direccion-grafica p {
+  font-size: 0.9rem;
+  color: #3d5278;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.info-direccion-grafica p:last-child {
+  margin-bottom: 0;
+}
+
+.enlace-mapa-google {
+  display: inline-block;
+  color: #1a4a8a;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.enlace-mapa-google:hover {
+  color: #00aadd;
+}
+
+@media (max-width: 992px) {
+  .contenedor-presentacion,
+  .contenedor-formulario-horario {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .bloque-contacto-imagen {
+    height: 280px;
+  }
+  
+  .campo-doble {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .seccion-presentacion-contacto,
+  .seccion-formulario-horario {
+    padding: 40px 15px;
+  }
+  .caja-formulario, .caja-aside-info {
+    padding: 20px;
+  }
+  .cabecera-contacto h1 {
+    font-size: 1.8rem;
+  }
+}

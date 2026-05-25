@@ -1,0 +1,56 @@
+
+#whatsapp-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    width: 60px;
+    height: 60px;
+}
+
+
+#whatsapp-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #25d366; 
+    border-radius: 50%;
+    z-index: -1; 
+    
+
+    animation: efectoRadar 2s infinite ease-out;
+}
+
+
+#whatsapp-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); 
+}
+
+
+#whatsapp-link img:hover {
+    transform: scale(1.1) translateY(-3px); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); 
+}
+
+
+
+@keyframes efectoRadar {
+    0% {
+        /* Inicia del mismo tamaño que el botón y totalmente visible */
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        /* Se expande un 60% más (escala 1.6) y se vuelve invisible */
+        transform: scale(1.6);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudio Altamira - Asesores & Contadores</title>
+  <link rel="stylesheet" href="portada-altamira.css">
+  <link rel="stylesheet" href="boton.css">
+</head>
+<body>
+
+  <div class="navegador">
+    <div class="logo">
+      <img src="Imagenes/LOGOO.png" alt="Estudio Altamira">
+    </div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+
+    <div class="menu-desplegable">
+  <a class="menu-titulo" href="servicios.html">Servicios ▾</a>
+  <div class="desplegable">
+    <a href="servicios.html#contable">Asesoría Contable</a>
+    <a href="servicios.html#tributaria">Asesoría Tributaria</a>
+    <a href="servicios.html#laboral">Asesoría Laboral</a>
+    <a href="servicios.html#auditoria">Auditorías Preventivas</a>
+    <a href="servicios.html#financiero">Análisis Financiero</a>
+    <a href="servicios.html#consultoria">Consultoría Empresarial</a>
+    <a href="index.html#promociones">Promociones ✦</a>
+  </div>
+</div>
+
+      <div class="menu-desplegable">
+  <a class="menu-titulo" href="boletines.html">Actualidad ▾</a>
+  <div class="desplegable">
+    <a href="boletines.html">Boletines Tributarios</a>
+          <a href="#">Noticias Contables</a>
+          <a href="#">Eventos</a>
+        </div>
+      </div>
+
+      <a href="contacto.html" class="boton-nav">Contacto</a>
+    </nav>
+  </div>
+
+  <div class="hero">
+    <div class="hero-texto">
+      <p class="hero-subtitulo">Asesores & Contadores de Confianza</p>
+      <h1>Su tranquilidad financiera es nuestra misión</h1>
+      <p>En Estudio Altamira brindamos asesoría contable, tributaria y financiera con rigor profesional y un trato estrictamente personalizado, entendiendo que cada cliente representa un desafío único. Con más de 15 años de trayectoria acompañando a empresas y emprendedores, nos hemos consolidado como un pilar estratégico en la gestión del crecimiento de nuestros aliados.</p>
+       <br>
+       <p>En nuestro estudio, la transparencia y la excellence técnica son los valores fundamentales que garantizan el éxito sostenible de quienes confían en nosotros.</p>
+    </div>
+
+    <form class="hero-formulario" id="formularioContacto">
+      <h3>Solicite su consulta</h3>
+      <div class="linea-azul"></div>
+      <p>Cuéntenos sobre su empresa y un especialista le responderá a la brevedad.</p>
+
+      <div id="mensajeAlerta"></div>
+
+      <div class="campo">
+        <label>Nombre completo</label>
+        <input type="text" id="nombreCompleto" placeholder="Juan García">
+      </div>
+      <div class="campo-doble">
+        <div class="campo">
+          <label>Teléfono</label>
+          <input type="tel" id="telefono" placeholder="+51 999 000 000">
+        </div>
+        <div class="campo">
+          <label>RUC / DNI</label>
+          <input type="text" id="documento" placeholder="20123456789">
+        </div>
+      </div>
+      <div class="campo">
+        <label>Correo electrónico</label>
+        <input type="email" id="correo" placeholder="correo@empresa.com">
+      </div>
+      <div class="campo">
+        <label>Servicio de interés</label>
+        <select id="servicio">
+          <option value="">Seleccione un servicio</option>
+          <option value="Contabilidad">Contabilidad General</option>
+          <option value="Tributaria">Asesoría Tributaria</option>
+          <option value="Planillas">Planillas y RRHH</option>
+          <option value="Auditoria">Auditoría</option>
+          <option value="Constitucion">Constitución de Empresas</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label>Mensaje (opcional)</label>
+        <textarea id="mensaje" placeholder="Cuéntenos brevemente sobre su necesidad..."></textarea>
+      </div>
+      <button type="submit" id="btnEnviar">Enviar Solicitud →</button>
+      <p class="nota">Respuesta en menos de 24 horas. Sin compromiso.</p>
+    </form>
+  </div>
+
+  <div class="acordeon-seccion">
+    <div class="seccion-titulo">
+      <span class="etiqueta">¿Por qué elegirnos?</span>
+      <h2>Nuestro compromiso con usted</h2>
+      <p>Descubra las razones por las que cientos de empresas confían en nosotros</p>
+    </div>
+    <div class="galeria">
+
+      <div class="tarjeta" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="tarjeta-contenido">
+          <span class="tag">Experiencia</span>
+          <h2>+15 Años en el mercado</h2>
+          <p>Trayectoria sólida asesorando empresas de todos los sectores.</p>
+          <a href="nosotros.html">Conocer más →</a>
+        </div>
+      </div>
+
+      <div class="tarjeta" style="background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1200&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="tarjeta-contenido">
+          <span class="tag">Equipo</span>
+          <h2>Profesionales certificados</h2>
+          <p>Contadores y asesores con certificaciones vigentes y actualización constante.</p>
+          <a href="nosotros.html#nuestro-equipo">Conocer más →</a>
+        </div>
+      </div>
+
+      <div class="tarjeta" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="tarjeta-contenido">
+          <span class="tag">Tecnología</span>
+          <h2>Herramientas digitales</h2>
+          <p>Plataformas modernas para gestión contable ágil y en tiempo real.</p>
+          <a href="#">Conocer más →</a>
+        </div>
+      </div>
+
+      <div class="tarjeta" style="background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop');">
+        <div class="overlay"></div>
+        <div class="tarjeta-contenido">
+          <span class="tag">Confianza</span>
+          <h2>Relación de largo plazo</h2>
+          <p>Nuestros clientes permanecen con nosotros porque entendemos su negocio.</p>
+          <a href="#">Conocer más →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="servicios-seccion">
+    <div class="seccion-titulo claro">
+      <span class="etiqueta azul">Lo que ofrecemos</span>
+      <h2>Servicios Destacados</h2>
+      <p>Soluciones contables y financieras integrales para su empresa</p>
+    </div>
+    <div class="servicios--">
+      <div class="servicio-1">
+        <h4>Asesoría Contable</h4>
+        <p>Estados financieros, teneduría de libros y registros contables conforme a NIIF.</p>
+      </div>
+      <div class="servicio-1">
+        <h4>Asesoría Tributaria</h4>
+        <p>Planificación fiscal, declaraciones y atención de fiscalizaciones SUNAT.</p>
+      </div>
+      <div class="servicio-1">
+        <h4>Asesoría Laboral</h4>
+        <p>Gestión de planillas, beneficios sociales y obligaciones laborales.</p>
+      </div>
+      <div class="servicio-1">
+        <h4>Auditorías Preventivas</h4>
+        <p>Auditoría contable, tributaria y laboral para evitar contingencias futuras.</p>
+      </div>
+      <div class="servicio-1">
+        <h4>Análisis Financiero</h4>
+        <p>Diagnóstico financiero y elaboración de presupuestos y proyecciones.</p>
+      </div>
+      <div class="servicio-1">
+        <h4>Consultoría Empresarial</h4>
+        <p>Revisión e implementación de procesos contables y gestión de costos.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="promo--">
+    <aside class="aside-horario">
+      <h3>Horario de Atención</h3>
+      <ul>
+        <li><span class="dia">Lunes – Viernes</span><span>9:00 am – 6:00 pm</span></li>
+        <li><span class="dia">Sábado</span><span>9:00 am – 1:00 pm</span></li>
+        <li><span class="dia">Domingo</span><span>Cerrado</span></li>
+      </ul>
+      <p>¿Necesita atención fuera de horario? Escríbanos y lo atendemos a la brevedad.</p>
+      <a href="#contacto">Contáctenos aquí</a>
+    </aside>
+
+    <div class="promo-seccion" id="promociones">
+      <div class="promo-izquierda">
+        <h2>Ofertas y Promociones Contables</h2>
+        <img src="Imagenes/promo.jpg" alt="Promociones">
+      </div>
+      <div class="promo-derecha">
+        <ul class="promo-lista">
+          <li><strong>Asesoramiento en Constitución de Empresas:</strong> Obtén consultas gratuitas para iniciar tu proceso de constitución empresarial con confianza.</li>
+          <li><strong>Descuentos especiales:</strong> Disfruta de descuentos exclusivos en servicios contables al confiar en nosotros por primera vez.</li>
+          <li><strong>Paquetes de servicios:</strong> Ahorra con nuestros paquetes de servicios diseñados para cubrir tus necesidades empresariales de manera integral.</li>
+          <li><strong>Seminarios y talleres gratuitos:</strong> Participa en eventos educativos gratuitos para nuestros clientes, donde podrás ampliar tus conocimientos.</li>
+          <li><strong>Análisis Financiero Personalizado:</strong> Recibe un análisis financiero gratuito para obtener una visión clara de tu situación y oportunidades de mejora.</li>
+          <li><strong>Boletines Tributarios Exclusivos:</strong> Manténte informado con nuestros boletines mensuales sobre cambios en la normativa tributaria.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#">Asesoría Contable</a></li>
+          <li><a href="#">Asesoría Tributaria</a></li>
+          <li><a href="#">Asesoría Laboral</a></li>
+          <li><a href="#">Auditorías Preventivas</a></li>
+          <li><a href="#">Análisis Financiero</a></li>
+          <li><a href="#">Consultoría Empresarial</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegación rápida</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+          <li><a href="#">Boletines</a></li>
+          <li><a href="#">Noticias</a></li>
+          <li><a href="#">Eventos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>+51 987 654 321 / +51 908 868 972</li>
+          <li>informes@estudioaltamira.pe</li>
+          <li>Av. El Sol 123, Of. 402, Cusco, Perú</li>
+          <li>Lun – Vie: 9:00 am – 6:00 pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Estudio Altamira — Asesores & Contadores. Todos los derechos reservados.</p>
+      <div>
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de uso</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="formulario.js"></script>
+
+  <div id="whatsapp-container">
+        <a href="https://wa.me/51982593999?text=Hola,%20deseo%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20asesor%C3%ADa%20contable%20y%20tributaria.%20Muchas%20gracias." target="_blank" id="whatsapp-link">
+            <img src="Imagenes/whatsapp-icon.png" alt="WhatsApp" id="whatsapp-icon">
+        </a>
+    </div>
+
+    <script src="boton.js"></script>
+</body>
+</html>
